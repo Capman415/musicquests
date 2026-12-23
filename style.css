@@ -8,6 +8,7 @@ nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:#fff;text-
 .hero h1{font-size:2.6em;margin:.2em 0;color:var(--yel);text-shadow:3px 3px 0 var(--red)}
 main{max-width:1000px;margin:auto;padding:10px 20px}section{margin:40px 0}
 h2{font-size:1.9em;color:var(--blue);border-bottom:5px solid var(--yel);display:block;width:fit-content;max-width:100%}
+.app h2,.center h2{margin-left:auto;margin-right:auto}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 0 var(--sky)}
 .vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -42,7 +43,8 @@ button.btn{border:0;cursor:pointer;font-family:inherit}
 .essentials h3{color:var(--blue);margin:1.1em 0 .4em;font-size:1.2em}
 .essentials ul,.packet ul{margin:.3em 0 .6em;padding-left:1.2em}
 .essentials li,.packet li{margin:.28em 0}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:12px 0}
+.flow{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0}
+.flow .card{flex:1 1 240px}
 .flow .card h3{margin-top:0;font-size:1.05em}
 .flow .card p{margin:.35em 0 0;font-size:.92em}
 .note{background:var(--cream);border-radius:14px;padding:14px 16px;margin:14px 0 0}
